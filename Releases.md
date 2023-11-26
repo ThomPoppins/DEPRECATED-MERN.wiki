@@ -1,7 +1,3 @@
----
-'starter-vite-react': patch
----
-
 - [Version v0.0.3 Release Notes](#version-v003-release-notes)
   - [Funtional Demo:](#funtional-demo)
   - [New Features](#new-features)
