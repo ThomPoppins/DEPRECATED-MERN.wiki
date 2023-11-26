@@ -1,5 +1,3 @@
-# MERN_STACK_PROJ. :rocket:
-
 ## Application Description
 
 A commercial _FullStack JavaScript_ application in early development, building upon the _MERN stack_ mainly with _React_ (+ _Redux_ state management) on the client side and _ExpressJS_ backend server providing API end points on Node.js for data management between the client and _MongoDB_ database with the NPM _Mongoose_ package (a popular Object Data Modeling (ODM) library) for authenticated data transfer between the backend server and MongoDB database.
