@@ -25,7 +25,7 @@
 
 ## Funtional Demo:
 
-![Demo](https://github.com/ThomPoppins/MERN_STACK_PROJ./blob/main/screenshots/GIF/2023-11-26-Demo-Login-Searh-Invite.gif?raw=true)
+![Demo](https://cdn.jsdelivr.net/gh/ThomPoppins/MERN_STACK_PROJ.@main/screenshots/GIF/2023-11-26-Demo-Login-Searh-Invite.gif?raw=true)
 
 ## New Features
 
